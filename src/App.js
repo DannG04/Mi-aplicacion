@@ -9,7 +9,7 @@ function App() {
         <p>
           My first react App.
         </p>
-        <img src = "https://media.giphy.com/media/6uGhZ2j8g1x6g/giphy.gif" alt="react gif"/>
+        <img src = "https://media.giphy.com/media/6uGhZ2j8g1x6g/giphy.gifdsgfdsg" alt="react gif"/>
       </header>
     </div>
   );
